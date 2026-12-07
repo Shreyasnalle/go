@@ -32,6 +32,8 @@ My notes and code from learning Go, one topic per folder, in the order I learned
 
 Written against Go 1.22.
 
+The `main.go` in this repository is a generic starter file, kept only so the repository shows the language. It is not part of the notes.
+
 ## License
 
 All rights reserved. See [LICENSE](LICENSE).
