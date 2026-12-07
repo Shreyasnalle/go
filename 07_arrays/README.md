@@ -1,5 +1,7 @@
 # 07 — Arrays
 
+> **This folder is an overview.** The main source code is private.
+
 Fixed-size sequences, and the copying behaviour that surprises people.
 
 - Declaring arrays and letting the compiler count with `[...]`
@@ -7,4 +9,4 @@ Fixed-size sequences, and the copying behaviour that surprises people.
 - Looping over them
 - 2D arrays
 
-`main.go` here is a short sample of the topic. My own notes and code are private.
+`main.go` here is a short sample of the topic, not my own notes or code.

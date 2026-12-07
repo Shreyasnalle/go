@@ -1,5 +1,7 @@
 # 08 — Slices
 
+> **This folder is an overview.** The main source code is private.
+
 The type you actually reach for, and what sits underneath it.
 
 - Slicing an array, and what the slice header holds
@@ -10,4 +12,4 @@ The type you actually reach for, and what sits underneath it.
 - `range`
 - 2D and 3D slices
 
-`main.go` here is a short sample of the topic. My own notes and code are private.
+`main.go` here is a short sample of the topic, not my own notes or code.

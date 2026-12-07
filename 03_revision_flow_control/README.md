@@ -1,5 +1,7 @@
 # 03 — Flow control
 
+> **This folder is an overview.** The main source code is private.
+
 A revision pass over branching, plus the packaging rule that trips people up.
 
 - One folder = one package, and why splitting across files is fine
@@ -7,4 +9,4 @@ A revision pass over branching, plus the packaging rule that trips people up.
 - `switch`, including the tagless form used as if-else
 - `fallthrough`, and why Go does not do it by default
 
-`main.go` here is a short sample of the topic. My own notes and code are private.
+`main.go` here is a short sample of the topic, not my own notes or code.

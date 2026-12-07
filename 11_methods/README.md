@@ -1,5 +1,7 @@
 # 11 — Methods
 
+> **This folder is an overview.** The main source code is private.
+
 Attaching behaviour to a type.
 
 - Methods vs plain functions
@@ -7,4 +9,4 @@ Attaching behaviour to a type.
 - Go taking `&` and `*` for you at the call site
 - Methods on types that are not structs
 
-`main.go` here is a short sample of the topic. My own notes and code are private.
+`main.go` here is a short sample of the topic, not my own notes or code.
