@@ -32,7 +32,7 @@ My notes and code from learning Go, one topic per folder, in the order I learned
 
 Written against Go 1.22.
 
-The `main.go` in this repository is a generic starter file, kept only so the repository shows the language. It is not part of the notes.
+Each folder here holds a short `main.go` sample of its topic, runnable with `go run ./02_basics` and so on. They are written for this overview and are not my notes — those, and the code I actually worked through, are private.
 
 ## License
 

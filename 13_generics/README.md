@@ -8,4 +8,4 @@ Writing one function that works for many types.
 - Several type parameters at once
 - Generic types, built up to a generic stack
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

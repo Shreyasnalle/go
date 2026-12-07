@@ -8,4 +8,4 @@ The shape of a Go program and what happens when you run it.
 - `go run` vs `go build`, and cross-compiling with `GOOS` / `GOARCH`
 - `go.mod` and what a module is
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

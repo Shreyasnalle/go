@@ -8,4 +8,4 @@ What a variable holds, and how to hand out its address instead of its value.
 - Nil pointers
 - `new`
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

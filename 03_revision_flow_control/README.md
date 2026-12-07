@@ -7,4 +7,4 @@ A revision pass over branching, plus the packaging rule that trips people up.
 - `switch`, including the tagless form used as if-else
 - `fallthrough`, and why Go does not do it by default
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

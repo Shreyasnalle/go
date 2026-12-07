@@ -8,4 +8,4 @@ Functions as ordinary values you can pass around.
 - Closures, and the state they capture
 - Worked examples: an adder, a fibonacci generator and a counter
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

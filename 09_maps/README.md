@@ -9,4 +9,4 @@ Key-value lookup and its sharp edges.
 - A word-count example
 - When to reach for a map and when a struct is the better fit
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

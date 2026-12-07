@@ -10,4 +10,4 @@ How goroutines talk to each other.
 - A worker pool
 - What causes a deadlock
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

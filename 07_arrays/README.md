@@ -7,4 +7,4 @@ Fixed-size sequences, and the copying behaviour that surprises people.
 - Looping over them
 - 2D arrays
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

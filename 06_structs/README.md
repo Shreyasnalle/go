@@ -8,4 +8,4 @@ Grouping related fields into one type.
 - When two struct values are comparable
 - Exported fields, JSON encoding and struct tags
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

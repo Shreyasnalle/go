@@ -9,4 +9,4 @@ Describing what a type can do rather than what it is.
 - `Stringer`
 - The `error` interface, wrapping with `%w`, and `errors.Is` / `errors.As`
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

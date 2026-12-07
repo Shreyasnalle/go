@@ -7,4 +7,4 @@ Scheduling work to run as a function returns.
 - Using it for cleanup that must not be forgotten
 - `panic` and `recover`
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

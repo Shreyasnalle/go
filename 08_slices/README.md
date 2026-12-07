@@ -10,4 +10,4 @@ The type you actually reach for, and what sits underneath it.
 - `range`
 - 2D and 3D slices
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.

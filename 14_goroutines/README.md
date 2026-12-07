@@ -8,4 +8,4 @@ Running things at the same time.
 - `sync.WaitGroup` for waiting on a group of them
 - Seeing a race condition, then fixing it with `sync.Mutex`
 
-Notes and code are private.
+`main.go` here is a short sample of the topic. My own notes and code are private.
