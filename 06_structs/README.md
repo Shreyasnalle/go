@@ -1,0 +1,11 @@
+# 06 — Structs
+
+Grouping related fields into one type.
+
+- Declaring structs and writing struct literals
+- Pointers to structs, and the shorthand Go allows
+- Nested and anonymous structs
+- When two struct values are comparable
+- Exported fields, JSON encoding and struct tags
+
+Notes and code are private.

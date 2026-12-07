@@ -1,0 +1,11 @@
+# 05 — Pointers
+
+What a variable holds, and how to hand out its address instead of its value.
+
+- Reference types and value types
+- `&` to take an address, `*` to follow one
+- Pass by value vs passing a pointer, and when each matters
+- Nil pointers
+- `new`
+
+Notes and code are private.

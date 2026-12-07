@@ -1,0 +1,13 @@
+# 08 — Slices
+
+The type you actually reach for, and what sits underneath it.
+
+- Slicing an array, and what the slice header holds
+- `len` vs `cap`
+- `make`, and how `append` grows the backing array
+- The nil slice
+- `copy`
+- `range`
+- 2D and 3D slices
+
+Notes and code are private.
